@@ -36,3 +36,5 @@ buildNumber.properties
 
 # IDEA
 .idea/
+config.bat
+node_modules
